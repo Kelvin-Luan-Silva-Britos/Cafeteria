@@ -1,0 +1,33 @@
+POINT DO SABOR - WEBSITE
+
+Tecnologias: HTML5, CSS3 e JavaScript puro.
+
+Páginas:
+- index.html: página inicial
+- cardapio.html: cardápio por categorias com filtros
+- sobre.html: apresentação institucional
+- espaco.html: galeria do ambiente
+- contato.html: localização e redes sociais
+
+Arquivos compartilhados:
+- styles.css: identidade visual e responsividade
+- script.js: menu mobile, filtros do cardápio e links configuráveis
+- config.js: links externos do estabelecimento
+- assets/logo-point-do-sabor.png: logotipo original com fundo branco removido
+
+Como executar:
+1. Extraia a pasta point-do-sabor.
+2. Abra a pasta no Visual Studio Code.
+3. Use a extensão Live Server para abrir index.html.
+
+Identidade visual revisada:
+- Azul-marinho: #081B40
+- Creme: #FBE8CF
+- Amarelo-ouro: #FDAC2F
+
+Observações:
+- As imagens do cardápio são ilustrativas e carregadas do Unsplash pela internet.
+- O cardápio contém sugestões ainda não confirmadas pela cafeteria.
+- Os preços não foram inventados; aparecem como "Consulte".
+- O link do iFood deve ser configurado em config.js quando estiver disponível.
+- Substitua imagens ilustrativas pelas fotografias reais antes da publicação.
